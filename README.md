@@ -19,6 +19,8 @@ laboratory deployment described in the paper used the same decision logic
 inside a Gradio interface; that part of the code is specific to our lab and
 is not included here.
 
+<img width="1524" height="846" alt="GA_final" src="https://github.com/user-attachments/assets/a2ea7266-5141-4d4d-96ee-46baa509f0e1" />
+
 
 ## Install
 
