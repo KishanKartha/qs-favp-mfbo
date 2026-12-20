@@ -3,9 +3,9 @@
  
 Code accompanying the paper:
  
-> Kartha, K. and James, A. P. *Cost-aware multi-fidelity scheduling and
-> cross-fidelity anomaly resolution for iterative learning under laboratory
-> constraints.* (2026)
+> Kartha, K.; James, A. Queue-Scheduled Multi-Fidelity Bayesian Optimisation with 
+> Cross-Fidelity Anomaly Resolution for Laboratory Deployment. 
+> Mach. Learn. Knowl. Extr. 2026, 8, 268. https://doi.org/10.3390/make8090268
  
 Two ideas are implemented here. The first is a queue-scheduling layer for
 multi-fidelity Bayesian optimisation, which batches expensive measurements
